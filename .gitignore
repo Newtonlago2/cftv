@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.postgres_data/
+.redis_data/
+.vscode/
+node_modules/
+dist/
